@@ -763,118 +763,6 @@ a.lokasi-btn {
   display: block;
 }
 
-.contact {
-  padding: 90px 8%;
-  background-color: #1d1410;
-}
-
-.contact-isi-full {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 50px;
-}
-
-.contact-deskripsi {
-  width: 30%;
-  text-align: left;
-}
-
-.contact-title {
-  color: #b8845a;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  margin-bottom: 10px;
-}
-
-.contact-subtitle {
-  font-size: 32px;
-  color: white;
-  margin-bottom: 15px;
-  line-height: 1.3;
-}
-
-.contact-teks {
-  color: #d0d0d0;
-  font-size: 15px;
-  line-height: 1.7;
-}
-
-.contact-fitur {
-  display: flex;
-  gap: 20px;
-  width: 70%;
-  justify-content: flex-end;
-}
-
-.contact-fitur-box-full {
-  background: #271b16;
-  flex: 1;
-  max-width: 360px;
-  padding: 30px 25px;
-  border-radius: 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.contact-fitur-box {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  width: 100%;
-}
-
-.contact-fitur-box i {
-  text-decoration: none;
-  font-size: 38px;
-  color: #b8845a;
-  line-height: 1;
-}
-
-.contact-fitur-box-teks {
-  flex: 1;
-  text-align: left;
-}
-
-.contact-fitur-title {
-  color: white;
-  font-size: 18px;
-  font-weight: 600;
-  margin-bottom: 4px;
-}
-
-.contact-fitur-subtitle {
-  color: #b0b0b0;
-  font-size: 13px;
-  margin-bottom: 0;
-}
-
-.btn-contact-fitur {
-  width: 100%;
-}
-
-.btn-contact {
-  display: block;
-  width: 100%;
-  background-color: #271b16;
-  border: 1px solid #a8744b;
-  color: white;
-  padding: 12px 0;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 13px;
-  font-weight: 500;
-  text-align: center;
-  transition: 0.3s;
-  text-decoration: none;
-}
-
-.btn-contact:hover {
-  background-color: #a8744b;
-}
-
 .footer {
   padding: 80px 8% 40px;
   background-color: #16100c;
@@ -1374,40 +1262,6 @@ a.lokasi-btn {
   }
 
   /* ========================================================================
-     7. CONTACT
-     ======================================================================== */
-  .contact {
-    padding: 70px 6%;
-  }
-
-  .contact-isi-full {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 40px;
-  }
-
-  .contact-deskripsi {
-    width: 100%;
-    max-width: 640px;
-  }
-
-  .contact-fitur {
-    flex-wrap: wrap;
-    width: 100%;
-    justify-content: flex-start;
-    gap: 20px;
-  }
-
-  .contact-fitur-box-full {
-    flex: 1 1 260px;
-    max-width: 340px;
-  }
-
-  .contact-subtitle {
-    font-size: 2rem;
-  }
-
-  /* ========================================================================
      8. FOOTER
      ======================================================================== */
   .footer {
@@ -1798,40 +1652,6 @@ a.lokasi-btn {
   .lokasi-image img {
     height: 340px;
     object-fit: cover;
-  }
-
-  /* ========================================================================
-     7. CONTACT
-     ======================================================================== */
-  .contact {
-    padding: 70px 6%;
-  }
-
-  .contact-isi-full {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 40px;
-  }
-
-  .contact-deskripsi {
-    width: 100%;
-    max-width: 640px;
-  }
-
-  .contact-fitur {
-    flex-wrap: wrap;
-    width: 100%;
-    justify-content: flex-start;
-    gap: 20px;
-  }
-
-  .contact-fitur-box-full {
-    flex: 1 1 260px;
-    max-width: 340px;
-  }
-
-  .contact-subtitle {
-    font-size: 2rem;
   }
 
   /* ========================================================================
@@ -2418,77 +2238,6 @@ a.lokasi-btn {
   .lokasi-image img {
     height: 260px;
     margin-bottom: 17px;
-  }
-
-  /* --- Section wrapper ----------------------------------------------------- */
-  .contact {
-    padding: 55px 6%;
-  }
-
-  /* --- Container utama ----------------------------------------------------- */
-  .contact-isi-full {
-    display: flex; /* Pastikan flexbox aktif */
-    flex-direction: column;
-    align-items: stretch; /* JINAKKAN CENTER DESKTOP: paksa lebar 100% */
-    justify-content: flex-start; /* Paksa konten menumpuk rapat ke atas */
-    gap: 28px;
-    height: auto !important; /* Reset tinggi halaman */
-  }
-
-  /* --- Blok title, subtitle, deskripsi ------------------------------------- */
-  .contact-deskripsi {
-    width: 100%;
-  }
-
-  .contact-title {
-    font-size: 0.75rem;
-  }
-
-  .contact-subtitle {
-    font-size: 1.85rem;
-    margin-bottom: 12px;
-  }
-
-  .contact-teks {
-    font-size: 0.95rem;
-  }
-
-  /* --- Fitur box 1, 2, 3 --------------------------------------------------- */
-  .contact-fitur {
-    display: flex; /* Pastikan flexbox aktif */
-    flex-direction: column;
-    align-items: stretch; /* Paksa kartu melebar penuh ke samping */
-    justify-content: flex-start; /* Singkirkan ruang kosong vertikal berlebih */
-    width: 100%;
-    gap: 16px;
-    height: auto !important; /* Reset tinggi */
-  }
-
-  .contact-fitur-box-full {
-    flex: none !important; /* MEMATIKAN EFEK MELAR DESKTOP (SANGAT PENTING) */
-    width: 100%;
-    max-width: 100%;
-    height: auto !important; /* Memaksa tinggi menciut pas dengan tombol */
-    padding: 24px 20px;
-    gap: 16px;
-    box-sizing: border-box; /* Mengamankan padding */
-  }
-
-  .contact-fitur-box i {
-    font-size: 32px;
-  }
-
-  .contact-fitur-title {
-    font-size: 1.05rem;
-  }
-
-  .contact-fitur-subtitle {
-    font-size: 0.8rem;
-  }
-
-  .btn-contact {
-    padding: 12px 0;
-    font-size: 0.8rem;
   }
 
   /* --- Section wrapper ----------------------------------------------------- */
