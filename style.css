@@ -2564,6 +2564,51 @@ a.lokasi-btn {
   }
 }
 
+/* Mengubah jangkauan dari 512px menjadi 720px agar mencakup HP seperti Vivo Y17s */
+@media screen and (max-width: 720px) {
+  .reservasi {
+    padding: 30px 15px;
+  }
+
+  .reservasi-text {
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  .reservasi-title {
+    font-size: 12px;
+    margin-bottom: 5px;
+  }
+
+  .reservasi-subtitle {
+    font-size: 24px;
+  }
+
+  .reservasi-form {
+    width: 100%;
+    max-width: 100%;
+    padding: 22px 18px; /* Padding pas untuk layar Vivo Y17s */
+    box-sizing: border-box;
+  }
+
+  .text-input {
+    font-size: 13px;
+    margin: 12px 0 5px 0;
+  }
+
+  .reservasi-form input {
+    padding: 12px;
+    font-size: 13px;
+    margin-bottom: 0;
+  }
+
+  #reservasi-btn {
+    margin-top: 22px;
+    padding: 14px;
+    font-size: 14px;
+  }
+}
+
 /* ==========================================================================
    RESPONSIVE ADD-ON — HP KECIL (max-width: 512px)
    Tempel blok ini di BAWAH file CSS kamu (setelah blok tablet & mobile
