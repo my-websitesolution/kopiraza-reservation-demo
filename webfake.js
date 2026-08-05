@@ -72,7 +72,7 @@ function kirimWA() {
 
   const nomor = "6283849956173";
 
-  const pesan = `Halo WENSKA, Saya ingin reservasi dengan detail berikut.
+  const pesan = `Halo KOPIRAZA, Saya ingin reservasi dengan detail berikut.
 
 Nama: ${nama}
 Tanggal: ${tanggal}
